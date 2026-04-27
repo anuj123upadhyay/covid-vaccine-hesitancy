@@ -1,0 +1,30 @@
+# COVID Vaccine Hesitancy Project Dependencies
+# NOTE: For best compatibility, use Python 3.10-3.12
+
+# Core Data Science
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+
+# NLP
+nltk>=3.8.0
+textblob>=0.17.0
+vaderSentiment>=3.3.2
+# gensim>=4.3.0  # Optional: for Word2Vec (uncomment if using Python 3.10-3.12)
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+wordcloud>=1.9.0
+
+# Utilities
+tqdm>=4.65.0
+joblib>=1.3.0
+kaggle>=1.5.0
+
+# Development
+jupyter>=1.0.0
